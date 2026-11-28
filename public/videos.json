@@ -1,306 +1,306 @@
 [
- {
-  "slug": "01-coca-cola",
-  "titulo": "Coca-Cola: de US$ 2.300 a US$ 300 bilhões",
-  "resumo": "Um farmacêutico de Atlanta criou a bebida. Quem ficou rico foi quem soube vender.",
-  "tema": "Empresas",
-  "publicado": "2026-11-25T18:07:00-03:00",
-  "duracao": 54,
-  "video": "/v/01-coca-cola.mp4",
-  "links": {
-   "instagram": "https://www.instagram.com/reel/DgLdb71hDR_/",
-   "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7712219126059797781",
-   "facebook": "https://facebook.com/reel/1138610288890586",
-   "youtube": "https://www.youtube.com/shorts/qYhEhZ-0mB8"
+  {
+    "slug": "01-coca-cola",
+    "titulo": "Coca-Cola: de US$ 2.300 a US$ 300 bilhões",
+    "resumo": "Um farmacêutico de Atlanta criou a bebida. Quem ficou rico foi quem soube vender.",
+    "tema": "Empresas",
+    "publicado": "2026-11-25T18:07:00-03:00",
+    "duracao": 54,
+    "video": "/v/01-coca-cola.mp4",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DgLdb71hDR_/",
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7712219126059797781",
+      "facebook": "https://facebook.com/reel/1138610288890586",
+      "youtube": "https://www.youtube.com/shorts/qYhEhZ-0mB8"
+    }
+  },
+  {
+    "slug": "02-plano-collor",
+    "titulo": "O dia em que o governo travou seu dinheiro",
+    "resumo": "16 de março de 1990: tudo acima de NCz$ 50 mil ficou preso por 18 meses.",
+    "tema": "Brasil",
+    "publicado": "2026-11-25T21:15:00-03:00",
+    "duracao": 60,
+    "video": "/v/02-plano-collor.mp4",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DgLy8w-hA9U/",
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7712267532098424072",
+      "facebook": "https://facebook.com/reel/1769916827420290",
+      "youtube": "https://www.youtube.com/shorts/s7pmR-Fyopg"
+    }
+  },
+  {
+    "slug": "03-fordlandia",
+    "titulo": "A cidade de US$ 20 milhões que Ford perdeu na Amazônia",
+    "resumo": "Henry Ford ergueu uma cidade americana no Pará. Em 1945, entregou tudo por US$ 244 mil.",
+    "tema": "Brasil",
+    "publicado": "2026-11-25T22:18:00-03:00",
+    "duracao": 72,
+    "video": "/v/03-fordlandia.mp4",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DgL6JiQxgro/",
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7712283773982739718",
+      "facebook": "https://facebook.com/reel/1166901079203808",
+      "youtube": "https://www.youtube.com/shorts/Qalq3SukV_U"
+    }
+  },
+  {
+    "slug": "04-hailey-rhode",
+    "titulo": "A frase que virou meme e o bilhão por trás dela",
+    "resumo": "A Rhode, de Hailey Bieber, foi vendida por até US$ 1 bilhão. E a conta fecha.",
+    "tema": "Empresas",
+    "publicado": "2026-11-25T22:52:00-03:00",
+    "duracao": 70,
+    "video": "/v/04-hailey-rhode.mp4",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DgL-IiJBGig/",
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7712292645342629126",
+      "facebook": "https://facebook.com/reel/1572900498229923",
+      "youtube": "https://www.youtube.com/shorts/FLYyo1KQluQ"
+    }
+  },
+  {
+    "slug": "05-eike-batista",
+    "titulo": "Eike Batista: de US$ 30 bilhões a patrimônio negativo",
+    "resumo": "De 7º mais rico do mundo a patrimônio negativo em menos de 2 anos.",
+    "tema": "Brasil",
+    "publicado": "2026-11-26T10:00:00-03:00",
+    "duracao": 74,
+    "video": "/v/05-eike-batista.mp4",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DgNSFm-BOAM/",
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7712465896496778516",
+      "facebook": "https://facebook.com/reel/1031466762577280",
+      "youtube": "https://www.youtube.com/shorts/lUw2WzRJiIM"
+    }
+  },
+  {
+    "slug": "07-nintendo",
+    "titulo": "Nintendo: antes do Mario, táxi, arroz e motel",
+    "resumo": "Mais de 135 anos de história, de loja de cartas a gigante dos games.",
+    "tema": "Empresas",
+    "publicado": "2026-11-26T18:00:00-03:00",
+    "duracao": 75,
+    "video": "/v/07-nintendo.mp4",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DgOIZUTtITg/",
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7712589231847116052",
+      "facebook": "https://facebook.com/reel/1743331590543131",
+      "youtube": "https://www.youtube.com/shorts/jrRCxCzPCqo"
+    }
+  },
+  {
+    "slug": "06-black-friday",
+    "titulo": "De onde veio o nome Black Friday?",
+    "resumo": "Do caos nas ruas da Filadélfia a US$ 11,8 bilhões gastos online num só dia.",
+    "tema": "Mundo",
+    "publicado": "2026-11-27T10:00:00-03:00",
+    "duracao": 70,
+    "video": "/v/06-black-friday.mp4",
+    "links": {
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7712836328496319796",
+      "facebook": "https://facebook.com/reel/1957661978952297"
+    }
+  },
+  {
+    "slug": "09-blockbuster",
+    "titulo": "A Blockbuster recusou a Netflix por US$ 50 milhões",
+    "resumo": "Em 2000, a rainha das locadoras riu da proposta. Hoje a Netflix vale quase 5 mil vezes aquela oferta.",
+    "tema": "Empresas",
+    "publicado": "2026-11-28T18:00:00-03:00",
+    "duracao": 82,
+    "video": "/v/09-blockbuster-b.mp4",
+    "links": {}
+  },
+  {
+    "slug": "08-americanas",
+    "titulo": "O rombo de R$ 20 bilhões da Americanas",
+    "resumo": "Em um único dia, uma das maiores varejistas do Brasil perdeu 77% do valor na bolsa.",
+    "tema": "Brasil",
+    "publicado": "2026-11-29T18:00:00-03:00",
+    "duracao": 94,
+    "video": "/v/08-americanas-b.mp4",
+    "links": {}
+  },
+  {
+    "slug": "11-tulipomania",
+    "titulo": "A bolha das tulipas: mito x realidade",
+    "resumo": "Um bulbo valeu mais de 10 anos de salário de um artesão. Mas a quebradeira foi bem menor do que a lenda.",
+    "tema": "Mundo",
+    "publicado": "2026-11-30T18:00:00-03:00",
+    "duracao": 82,
+    "video": "/v/11-tulipomania-b.mp4",
+    "links": {}
+  },
+  {
+    "slug": "10-havaianas",
+    "titulo": "Havaianas: de chinelo de pobre a moda",
+    "resumo": "Já foi chamado de chinelo de pobre. Em 2025, vendeu 228 milhões de pares.",
+    "tema": "Brasil",
+    "publicado": "2026-12-01T18:00:00-03:00",
+    "duracao": 73,
+    "video": "/v/10-havaianas.mp4",
+    "links": {}
+  },
+  {
+    "slug": "doc-01-eike-batista",
+    "tipo": "documentario",
+    "titulo": "Eike Batista: de 7º mais rico do mundo a patrimônio negativo",
+    "resumo": "A ascensão e a queda do império X, do maior IPO da Bolsa à recuperação judicial, à prisão e ao que sobrou.",
+    "sinopse": [
+      "Em março de 2012, Eike Batista era o 7º homem mais rico do mundo, com US$ 30 bilhões segundo a Forbes. Dois anos e meio depois, disse que seu patrimônio era negativo.",
+      "O documentário conta a história do império X: o filho do presidente da Vale que fez fortuna com ouro, criou OGX, MMX, MPX, LLX e OSX, fez o maior IPO da Bolsa brasileira até então e viu tudo desabar quando o petróleo prometido não apareceu. Depois vieram a recuperação judicial, a Operação Eficiência, a prisão e o que sobrou das empresas.",
+      "As condenações citadas são de primeira instância e cabem recurso."
+    ],
+    "tema": "Brasil",
+    "publicado": "2026-11-27T15:25:00-03:00",
+    "duracao": 729,
+    "youtube": "FJFt1TV1Yzo",
+    "capa": "/capas/doc-01-eike-batista.jpg",
+    "capitulos": [
+      {
+        "t": 0,
+        "titulo": "A fortuna que virou negativa"
+      },
+      {
+        "t": 37,
+        "titulo": "O filho do homem da Vale"
+      },
+      {
+        "t": 103,
+        "titulo": "O milionário das manchetes"
+      },
+      {
+        "t": 154,
+        "titulo": "O império X"
+      },
+      {
+        "t": 258,
+        "titulo": "O auge"
+      },
+      {
+        "t": 334,
+        "titulo": "O poço que não jorrou"
+      },
+      {
+        "t": 478,
+        "titulo": "O efeito dominó"
+      },
+      {
+        "t": 536,
+        "titulo": "Da capa de revista à cadeia"
+      },
+      {
+        "t": 638,
+        "titulo": "O que sobrou do X"
+      },
+      {
+        "t": 693,
+        "titulo": "A lição"
+      }
+    ],
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=FJFt1TV1Yzo"
+    }
+  },
+  {
+    "slug": "12-decimo-terceiro",
+    "titulo": "O 13º salário já foi chamado de \"desastre\"",
+    "resumo": "Em 1962, um jornal chamou o 13º de desastroso. Em 2026, ele coloca R$ 399 bilhões na economia.",
+    "tema": "Brasil",
+    "publicado": "2026-12-02T18:00:00-03:00",
+    "duracao": 90,
+    "video": "/v/12-decimo-terceiro.mp4",
+    "links": {}
+  },
+  {
+    "slug": "13-pizza-bitcoin",
+    "titulo": "Ele pagou 2 pizzas com US$ 600 milhões",
+    "resumo": "Em 2010, 10.000 bitcoins compraram 2 pizzas de uns US$ 41. Na cotação de 28/11/2026, seriam cerca de US$ 600 milhões.",
+    "tema": "Mundo",
+    "publicado": "2026-12-03T18:00:00-03:00",
+    "duracao": 61,
+    "video": "/v/13-pizza-bitcoin.mp4",
+    "links": {}
+  },
+  {
+    "slug": "14-lego",
+    "titulo": "A LEGO quase faliu em 2004. Hoje bate recorde",
+    "resumo": "Perdeu mais de US$ 300 milhões em 2004, voltou ao tijolinho e faturou recorde em 2025.",
+    "tema": "Empresas",
+    "publicado": "2026-12-04T18:00:00-03:00",
+    "duracao": 70,
+    "video": "/v/14-lego.mp4",
+    "links": {}
+  },
+  {
+    "slug": "15-plano-real",
+    "titulo": "A moeda que não existia e acabou com a inflação",
+    "resumo": "Com preços subindo quase 2.500% ao ano, o Brasil criou a URV, uma moeda só de régua, que virou o Real.",
+    "tema": "Brasil",
+    "publicado": "2026-12-05T18:00:00-03:00",
+    "duracao": 71,
+    "video": "/v/15-plano-real.mp4",
+    "links": {}
+  },
+  {
+    "slug": "16-mansa-musa",
+    "titulo": "O rei que gastou tanto ouro que o ouro ficou barato",
+    "resumo": "Em 1324, Mansa Musa passou pelo Cairo e distribuiu tanto ouro que o metal perdeu valor no Egito.",
+    "tema": "Mundo",
+    "publicado": "2026-12-06T18:00:00-03:00",
+    "duracao": 62,
+    "video": "/v/16-mansa-musa.mp4",
+    "links": {}
+  },
+  {
+    "slug": "17-3g-capital",
+    "titulo": "3 brasileiros compraram o Burger King e o ketchup Heinz",
+    "resumo": "Do Banco Garantia à AmBev e à 3G Capital: Burger King por cerca de US$ 4 bilhões e Heinz por US$ 28 bilhões.",
+    "tema": "Empresas",
+    "publicado": "2026-12-07T18:00:00-03:00",
+    "duracao": 56,
+    "video": "/v/17-3g-capital.mp4",
+    "links": {}
+  },
+  {
+    "slug": "18-kodak",
+    "titulo": "A Kodak inventou a câmera digital. E faliu por causa dela",
+    "resumo": "Em 1975, um engenheiro da Kodak criou a primeira câmera digital. Em 2012, a empresa pediu recuperação judicial.",
+    "tema": "Empresas",
+    "publicado": "2026-12-08T18:00:00-03:00",
+    "duracao": 65,
+    "video": "/v/18-kodak.mp4",
+    "links": {}
+  },
+  {
+    "slug": "19-varig",
+    "titulo": "A maior aérea do Brasil foi vendida por US$ 24 milhões",
+    "resumo": "A Nova Varig foi leiloada em 2006 por US$ 24 milhões. Menos de um ano depois, a Gol pagou cerca de US$ 320 milhões.",
+    "tema": "Brasil",
+    "publicado": "2026-12-09T18:00:00-03:00",
+    "duracao": 64,
+    "video": "/v/19-varig.mp4",
+    "links": {}
+  },
+  {
+    "slug": "20-encol",
+    "titulo": "40 mil famílias pagaram e não receberam o apartamento",
+    "resumo": "A falência da Encol deixou 710 obras paradas e mudou a lei dos imóveis na planta.",
+    "tema": "Brasil",
+    "publicado": "2026-12-10T18:00:00-03:00",
+    "duracao": 67,
+    "video": "/v/20-encol.mp4",
+    "links": {}
+  },
+  {
+    "slug": "22-maksoud-plaza",
+    "titulo": "O hotel onde Sinatra cantou pode virar apartamentos",
+    "resumo": "O Maksoud Plaza, primeiro 5 estrelas de São Paulo, foi leiloado, fechou em 2021 e agora pode virar 398 apartamentos.",
+    "tema": "Brasil",
+    "publicado": "2026-11-28T15:20:00-03:00",
+    "duracao": 121,
+    "video": "/v/22-maksoud-plaza.mp4",
+    "links": {}
   }
- },
- {
-  "slug": "02-plano-collor",
-  "titulo": "O dia em que o governo travou seu dinheiro",
-  "resumo": "16 de março de 1990: tudo acima de NCz$ 50 mil ficou preso por 18 meses.",
-  "tema": "Brasil",
-  "publicado": "2026-11-25T21:15:00-03:00",
-  "duracao": 60,
-  "video": "/v/02-plano-collor.mp4",
-  "links": {
-   "instagram": "https://www.instagram.com/reel/DgLy8w-hA9U/",
-   "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7712267532098424072",
-   "facebook": "https://facebook.com/reel/1769916827420290",
-   "youtube": "https://www.youtube.com/shorts/s7pmR-Fyopg"
-  }
- },
- {
-  "slug": "03-fordlandia",
-  "titulo": "A cidade de US$ 20 milhões que Ford perdeu na Amazônia",
-  "resumo": "Henry Ford ergueu uma cidade americana no Pará. Em 1945, entregou tudo por US$ 244 mil.",
-  "tema": "Brasil",
-  "publicado": "2026-11-25T22:18:00-03:00",
-  "duracao": 72,
-  "video": "/v/03-fordlandia.mp4",
-  "links": {
-   "instagram": "https://www.instagram.com/reel/DgL6JiQxgro/",
-   "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7712283773982739718",
-   "facebook": "https://facebook.com/reel/1166901079203808",
-   "youtube": "https://www.youtube.com/shorts/Qalq3SukV_U"
-  }
- },
- {
-  "slug": "04-hailey-rhode",
-  "titulo": "A frase que virou meme e o bilhão por trás dela",
-  "resumo": "A Rhode, de Hailey Bieber, foi vendida por até US$ 1 bilhão. E a conta fecha.",
-  "tema": "Empresas",
-  "publicado": "2026-11-25T22:52:00-03:00",
-  "duracao": 70,
-  "video": "/v/04-hailey-rhode.mp4",
-  "links": {
-   "instagram": "https://www.instagram.com/reel/DgL-IiJBGig/",
-   "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7712292645342629126",
-   "facebook": "https://facebook.com/reel/1572900498229923",
-   "youtube": "https://www.youtube.com/shorts/FLYyo1KQluQ"
-  }
- },
- {
-  "slug": "05-eike-batista",
-  "titulo": "Eike Batista: de US$ 30 bilhões a patrimônio negativo",
-  "resumo": "De 7º mais rico do mundo a patrimônio negativo em menos de 2 anos.",
-  "tema": "Brasil",
-  "publicado": "2026-11-26T10:00:00-03:00",
-  "duracao": 74,
-  "video": "/v/05-eike-batista.mp4",
-  "links": {
-   "instagram": "https://www.instagram.com/reel/DgNSFm-BOAM/",
-   "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7712465896496778516",
-   "facebook": "https://facebook.com/reel/1031466762577280",
-   "youtube": "https://www.youtube.com/shorts/lUw2WzRJiIM"
-  }
- },
- {
-  "slug": "07-nintendo",
-  "titulo": "Nintendo: antes do Mario, táxi, arroz e motel",
-  "resumo": "Mais de 135 anos de história, de loja de cartas a gigante dos games.",
-  "tema": "Empresas",
-  "publicado": "2026-11-26T18:00:00-03:00",
-  "duracao": 75,
-  "video": "/v/07-nintendo.mp4",
-  "links": {
-   "instagram": "https://www.instagram.com/reel/DgOIZUTtITg/",
-   "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7712589231847116052",
-   "facebook": "https://facebook.com/reel/1743331590543131",
-   "youtube": "https://www.youtube.com/shorts/jrRCxCzPCqo"
-  }
- },
- {
-  "slug": "06-black-friday",
-  "titulo": "De onde veio o nome Black Friday?",
-  "resumo": "Do caos nas ruas da Filadélfia a US$ 11,8 bilhões gastos online num só dia.",
-  "tema": "Mundo",
-  "publicado": "2026-11-27T10:00:00-03:00",
-  "duracao": 70,
-  "video": "/v/06-black-friday.mp4",
-  "links": {
-   "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7712836328496319796",
-   "facebook": "https://facebook.com/reel/1957661978952297"
-  }
- },
- {
-  "slug": "09-blockbuster",
-  "titulo": "A Blockbuster recusou a Netflix por US$ 50 milhões",
-  "resumo": "Em 2000, a rainha das locadoras riu da proposta. Hoje a Netflix vale quase 5 mil vezes aquela oferta.",
-  "tema": "Empresas",
-  "publicado": "2026-11-28T18:00:00-03:00",
-  "duracao": 82,
-  "video": "/v/09-blockbuster-b.mp4",
-  "links": {}
- },
- {
-  "slug": "08-americanas",
-  "titulo": "O rombo de R$ 20 bilhões da Americanas",
-  "resumo": "Em um único dia, uma das maiores varejistas do Brasil perdeu 77% do valor na bolsa.",
-  "tema": "Brasil",
-  "publicado": "2026-11-29T18:00:00-03:00",
-  "duracao": 94,
-  "video": "/v/08-americanas-b.mp4",
-  "links": {}
- },
- {
-  "slug": "11-tulipomania",
-  "titulo": "A bolha das tulipas: mito x realidade",
-  "resumo": "Um bulbo valeu mais de 10 anos de salário de um artesão. Mas a quebradeira foi bem menor do que a lenda.",
-  "tema": "Mundo",
-  "publicado": "2026-11-30T18:00:00-03:00",
-  "duracao": 82,
-  "video": "/v/11-tulipomania-b.mp4",
-  "links": {}
- },
- {
-  "slug": "10-havaianas",
-  "titulo": "Havaianas: de chinelo de pobre a moda",
-  "resumo": "Já foi chamado de chinelo de pobre. Em 2025, vendeu 228 milhões de pares.",
-  "tema": "Brasil",
-  "publicado": "2026-12-01T18:00:00-03:00",
-  "duracao": 73,
-  "video": "/v/10-havaianas.mp4",
-  "links": {}
- },
- {
-  "slug": "doc-01-eike-batista",
-  "tipo": "documentario",
-  "titulo": "Eike Batista: de 7º mais rico do mundo a patrimônio negativo",
-  "resumo": "A ascensão e a queda do império X, do maior IPO da Bolsa à recuperação judicial, à prisão e ao que sobrou.",
-  "sinopse": [
-   "Em março de 2012, Eike Batista era o 7º homem mais rico do mundo, com US$ 30 bilhões segundo a Forbes. Dois anos e meio depois, disse que seu patrimônio era negativo.",
-   "O documentário conta a história do império X: o filho do presidente da Vale que fez fortuna com ouro, criou OGX, MMX, MPX, LLX e OSX, fez o maior IPO da Bolsa brasileira até então e viu tudo desabar quando o petróleo prometido não apareceu. Depois vieram a recuperação judicial, a Operação Eficiência, a prisão e o que sobrou das empresas.",
-   "As condenações citadas são de primeira instância e cabem recurso."
-  ],
-  "tema": "Brasil",
-  "publicado": "2026-11-27T15:25:00-03:00",
-  "duracao": 729,
-  "youtube": "FJFt1TV1Yzo",
-  "capa": "/capas/doc-01-eike-batista.jpg",
-  "capitulos": [
-   {
-    "t": 0,
-    "titulo": "A fortuna que virou negativa"
-   },
-   {
-    "t": 37,
-    "titulo": "O filho do homem da Vale"
-   },
-   {
-    "t": 103,
-    "titulo": "O milionário das manchetes"
-   },
-   {
-    "t": 154,
-    "titulo": "O império X"
-   },
-   {
-    "t": 258,
-    "titulo": "O auge"
-   },
-   {
-    "t": 334,
-    "titulo": "O poço que não jorrou"
-   },
-   {
-    "t": 478,
-    "titulo": "O efeito dominó"
-   },
-   {
-    "t": 536,
-    "titulo": "Da capa de revista à cadeia"
-   },
-   {
-    "t": 638,
-    "titulo": "O que sobrou do X"
-   },
-   {
-    "t": 693,
-    "titulo": "A lição"
-   }
-  ],
-  "links": {
-   "youtube": "https://www.youtube.com/watch?v=FJFt1TV1Yzo"
-  }
- },
- {
-  "slug": "12-decimo-terceiro",
-  "titulo": "O 13º salário já foi chamado de \"desastre\"",
-  "resumo": "Em 1962, um jornal chamou o 13º de desastroso. Em 2026, ele coloca R$ 399 bilhões na economia.",
-  "tema": "Brasil",
-  "publicado": "2026-12-02T18:00:00-03:00",
-  "duracao": 90,
-  "video": "/v/12-decimo-terceiro.mp4",
-  "links": {}
- },
- {
-  "slug": "13-pizza-bitcoin",
-  "titulo": "Ele pagou 2 pizzas com US$ 600 milhões",
-  "resumo": "Em 2010, 10.000 bitcoins compraram 2 pizzas de uns US$ 41. Na cotação de 28/11/2026, seriam cerca de US$ 600 milhões.",
-  "tema": "Mundo",
-  "publicado": "2026-12-03T18:00:00-03:00",
-  "duracao": 61,
-  "video": "/v/13-pizza-bitcoin.mp4",
-  "links": {}
- },
- {
-  "slug": "14-lego",
-  "titulo": "A LEGO quase faliu em 2004. Hoje bate recorde",
-  "resumo": "Perdeu mais de US$ 300 milhões em 2004, voltou ao tijolinho e faturou recorde em 2025.",
-  "tema": "Empresas",
-  "publicado": "2026-12-04T18:00:00-03:00",
-  "duracao": 70,
-  "video": "/v/14-lego.mp4",
-  "links": {}
- },
- {
-  "slug": "15-plano-real",
-  "titulo": "A moeda que não existia e acabou com a inflação",
-  "resumo": "Com preços subindo quase 2.500% ao ano, o Brasil criou a URV, uma moeda só de régua, que virou o Real.",
-  "tema": "Brasil",
-  "publicado": "2026-12-05T18:00:00-03:00",
-  "duracao": 71,
-  "video": "/v/15-plano-real.mp4",
-  "links": {}
- },
- {
-  "slug": "16-mansa-musa",
-  "titulo": "O rei que gastou tanto ouro que o ouro ficou barato",
-  "resumo": "Em 1324, Mansa Musa passou pelo Cairo e distribuiu tanto ouro que o metal perdeu valor no Egito.",
-  "tema": "Mundo",
-  "publicado": "2026-12-06T18:00:00-03:00",
-  "duracao": 62,
-  "video": "/v/16-mansa-musa.mp4",
-  "links": {}
- },
- {
-  "slug": "17-3g-capital",
-  "titulo": "3 brasileiros compraram o Burger King e o ketchup Heinz",
-  "resumo": "Do Banco Garantia à AmBev e à 3G Capital: Burger King por cerca de US$ 4 bilhões e Heinz por US$ 28 bilhões.",
-  "tema": "Empresas",
-  "publicado": "2026-12-07T18:00:00-03:00",
-  "duracao": 56,
-  "video": "/v/17-3g-capital.mp4",
-  "links": {}
- },
- {
-  "slug": "18-kodak",
-  "titulo": "A Kodak inventou a câmera digital. E faliu por causa dela",
-  "resumo": "Em 1975, um engenheiro da Kodak criou a primeira câmera digital. Em 2012, a empresa pediu recuperação judicial.",
-  "tema": "Empresas",
-  "publicado": "2026-12-08T18:00:00-03:00",
-  "duracao": 65,
-  "video": "/v/18-kodak.mp4",
-  "links": {}
- },
- {
-  "slug": "19-varig",
-  "titulo": "A maior aérea do Brasil foi vendida por US$ 24 milhões",
-  "resumo": "A Nova Varig foi leiloada em 2006 por US$ 24 milhões. Menos de um ano depois, a Gol pagou cerca de US$ 320 milhões.",
-  "tema": "Brasil",
-  "publicado": "2026-12-09T18:00:00-03:00",
-  "duracao": 64,
-  "video": "/v/19-varig.mp4",
-  "links": {}
- },
- {
-  "slug": "20-encol",
-  "titulo": "40 mil famílias pagaram e não receberam o apartamento",
-  "resumo": "A falência da Encol deixou 710 obras paradas e mudou a lei dos imóveis na planta.",
-  "tema": "Brasil",
-  "publicado": "2026-12-10T18:00:00-03:00",
-  "duracao": 67,
-  "video": "/v/20-encol.mp4",
-  "links": {}
- },
- {
-  "slug": "22-maksoud-plaza",
-  "titulo": "O hotel onde Sinatra cantou pode virar apartamentos",
-  "resumo": "O Maksoud Plaza, primeiro 5 estrelas de São Paulo, foi leiloado, fechou em 2021 e agora pode virar 398 apartamentos.",
-  "tema": "Brasil",
-  "publicado": "2026-11-28T15:20:00-03:00",
-  "duracao": 121,
-  "video": "/v/22-maksoud-plaza.mp4",
-  "links": {}
- }
 ]
