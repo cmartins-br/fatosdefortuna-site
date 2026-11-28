@@ -202,5 +202,95 @@
     "links": {
       "youtube": "https://www.youtube.com/watch?v=FJFt1TV1Yzo"
     }
+  },
+  {
+    "slug": "12-decimo-terceiro",
+    "titulo": "O 13º salário já foi chamado de \"desastre\"",
+    "resumo": "Em 1962, um jornal chamou o 13º de desastroso. Em 2026, ele coloca R$ 399 bilhões na economia.",
+    "tema": "Brasil",
+    "publicado": "2026-12-02T18:00:00-03:00",
+    "duracao": 90,
+    "video": "/v/12-decimo-terceiro.mp4",
+    "links": {}
+  },
+  {
+    "slug": "13-pizza-bitcoin",
+    "titulo": "Ele pagou 2 pizzas com US$ 600 milhões",
+    "resumo": "Em 2010, 10.000 bitcoins compraram 2 pizzas de uns US$ 41. Na cotação de 28/11/2026, seriam cerca de US$ 600 milhões.",
+    "tema": "Mundo",
+    "publicado": "2026-12-03T18:00:00-03:00",
+    "duracao": 61,
+    "video": "/v/13-pizza-bitcoin.mp4",
+    "links": {}
+  },
+  {
+    "slug": "14-lego",
+    "titulo": "A LEGO quase faliu em 2004. Hoje bate recorde",
+    "resumo": "Perdeu mais de US$ 300 milhões em 2004, voltou ao tijolinho e faturou recorde em 2025.",
+    "tema": "Empresas",
+    "publicado": "2026-12-04T18:00:00-03:00",
+    "duracao": 70,
+    "video": "/v/14-lego.mp4",
+    "links": {}
+  },
+  {
+    "slug": "15-plano-real",
+    "titulo": "A moeda que não existia e acabou com a inflação",
+    "resumo": "Com preços subindo quase 2.500% ao ano, o Brasil criou a URV, uma moeda só de régua, que virou o Real.",
+    "tema": "Brasil",
+    "publicado": "2026-12-05T18:00:00-03:00",
+    "duracao": 71,
+    "video": "/v/15-plano-real.mp4",
+    "links": {}
+  },
+  {
+    "slug": "16-mansa-musa",
+    "titulo": "O rei que gastou tanto ouro que o ouro ficou barato",
+    "resumo": "Em 1324, Mansa Musa passou pelo Cairo e distribuiu tanto ouro que o metal perdeu valor no Egito.",
+    "tema": "Mundo",
+    "publicado": "2026-12-06T18:00:00-03:00",
+    "duracao": 62,
+    "video": "/v/16-mansa-musa.mp4",
+    "links": {}
+  },
+  {
+    "slug": "17-3g-capital",
+    "titulo": "3 brasileiros compraram o Burger King e o ketchup Heinz",
+    "resumo": "Do Banco Garantia à AmBev e à 3G Capital: Burger King por cerca de US$ 4 bilhões e Heinz por US$ 28 bilhões.",
+    "tema": "Empresas",
+    "publicado": "2026-12-07T18:00:00-03:00",
+    "duracao": 56,
+    "video": "/v/17-3g-capital.mp4",
+    "links": {}
+  },
+  {
+    "slug": "18-kodak",
+    "titulo": "A Kodak inventou a câmera digital. E faliu por causa dela",
+    "resumo": "Em 1975, um engenheiro da Kodak criou a primeira câmera digital. Em 2012, a empresa pediu recuperação judicial.",
+    "tema": "Empresas",
+    "publicado": "2026-12-08T18:00:00-03:00",
+    "duracao": 65,
+    "video": "/v/18-kodak.mp4",
+    "links": {}
+  },
+  {
+    "slug": "19-varig",
+    "titulo": "A maior aérea do Brasil foi vendida por US$ 24 milhões",
+    "resumo": "A Nova Varig foi leiloada em 2006 por US$ 24 milhões. Menos de um ano depois, a Gol pagou cerca de US$ 320 milhões.",
+    "tema": "Brasil",
+    "publicado": "2026-12-09T18:00:00-03:00",
+    "duracao": 64,
+    "video": "/v/19-varig.mp4",
+    "links": {}
+  },
+  {
+    "slug": "20-encol",
+    "titulo": "40 mil famílias pagaram e não receberam o apartamento",
+    "resumo": "A falência da Encol deixou 710 obras paradas e mudou a lei dos imóveis na planta.",
+    "tema": "Brasil",
+    "publicado": "2026-12-10T18:00:00-03:00",
+    "duracao": 67,
+    "video": "/v/20-encol.mp4",
+    "links": {}
   }
 ]
