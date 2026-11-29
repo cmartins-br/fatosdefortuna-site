@@ -322,5 +322,15 @@
       "facebook": "https://facebook.com/reel/1203194602125546",
       "youtube": "https://www.youtube.com/shorts/kVmUSFGp9eo"
     }
+  },
+  {
+    "slug": "24-ndrangheta",
+    "titulo": "'Ndrangheta: a máfia que fatura mais que o McDonald's",
+    "resumo": "Segundo um instituto italiano, a máfia da Calábria faturou €53 bilhões em 2013. A cocaína passa pelo porto de Santos, e um dos chefões mais procurados da Itália foi preso na Paraíba.",
+    "tema": "Mundo",
+    "publicado": "2026-11-30T12:00:00-03:00",
+    "duracao": 83,
+    "video": "/v/24-ndrangheta.mp4",
+    "links": {}
   }
 ]
