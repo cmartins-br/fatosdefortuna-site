@@ -212,12 +212,12 @@ $("yr").textContent = now.getFullYear();
 const latest = live[0];
 if (latest){ { const fi=$("feat").querySelector("img"); if (!fi.getAttribute("src")) fi.src = capaWeb(latest); } $("feat").onclick = () => open(latest); $("watchLatest").onclick = () => open(latest); }
 
-const temas = ["Todos", ...new Set(live.map(v=>v.tema))];
+const temas = ["Todos", ...new Set(live.flatMap(v=>[v.tema,...(v.tambem||[])]))];
 let filtro = "Todos";
 function renderFilters(){ $("filters").innerHTML = temas.map(t=>`<button class="${t===filtro?"on":""}" data-t="${t}">${t}</button>`).join(""); }
 $("filters").onclick = e => { const t=e.target.dataset.t; if(!t) return; filtro=t; renderFilters(); renderGrid(); };
 function renderGrid(){
- const list = live.filter(v => filtro==="Todos" || v.tema===filtro);
+ const list = live.filter(v => filtro==="Todos" || v.tema===filtro || (v.tambem||[]).includes(filtro));
  $("grid").innerHTML = list.map(v=>`<article class="card" data-s="${v.slug}">
   <div class="thumb${yt(v)?" wide":""}"><img loading="lazy" width="360" height="640" src="${capaWeb(v)}" alt="${v.titulo}"><div class="play"><span></span></div><span class="dur">${mmss(v.duracao)}</span></div>
   <div class="meta"><div class="tag">${v.tema}</div><h3>${v.titulo}</h3><time>${fmt(v.publicado)}</time></div></article>`).join("");
