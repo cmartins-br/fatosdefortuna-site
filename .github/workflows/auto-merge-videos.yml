@@ -1,0 +1,65 @@
+# Merge automático dos PRs que só mexem na lista de vídeos e nas capas.
+# Vale só para branches claude/* deste repositório. Qualquer PR que mexa em
+# código, no index.html ou nesta própria pasta .github continua esperando o Celio.
+name: Merge automático (videos.json)
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: auto-merge-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  validar-e-mesclar:
+    if: >-
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      startsWith(github.event.pull_request.head.ref, 'claude/') &&
+      !github.event.pull_request.draft
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o PR
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+
+      - name: Conferir quais arquivos mudaram
+        id: arquivos
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          gh api "repos/${{ github.repository }}/pulls/$PR/files?per_page=100" --jq '.[].filename' > arquivos.txt
+          cat arquivos.txt
+          fora=$(grep -Ev '^public/videos\.json$|^public/capas/[a-z0-9-]+\.(jpg|webp)$' arquivos.txt || true)
+          if [ -n "$fora" ]; then
+            echo "Este PR mexe em outros arquivos; fica para o Celio mesclar:"
+            echo "$fora"
+            echo "so_lista=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "so_lista=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Validar videos.json
+        if: steps.arquivos.outputs.so_lista == 'true'
+        run: |
+          git fetch -q origin "${{ github.event.pull_request.base.ref }}"
+          git show "origin/${{ github.event.pull_request.base.ref }}:public/videos.json" > /tmp/base.json
+          git show "origin/${{ github.event.pull_request.base.ref }}:.github/scripts/validar_videos.py" > /tmp/validar.py
+          python3 /tmp/validar.py /tmp/base.json public/videos.json
+
+      - name: Mesclar
+        if: steps.arquivos.outputs.so_lista == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          gh api -X PUT "repos/${{ github.repository }}/pulls/$PR/merge" \
+            -f merge_method=squash \
+            -f sha="${{ github.event.pull_request.head.sha }}"
+          gh api -X DELETE "repos/${{ github.repository }}/git/refs/heads/${{ github.event.pull_request.head.ref }}" || true
