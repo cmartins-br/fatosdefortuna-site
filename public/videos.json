@@ -101,6 +101,7 @@
     "duracao": 70,
     "video": "/v/06-black-friday.mp4",
     "links": {
+      "instagram": "https://www.instagram.com/reel/DgQtXgEzx-g/",
       "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7712836328496319796",
       "facebook": "https://facebook.com/reel/1957661978952297"
     }
@@ -114,7 +115,11 @@
     "publicado": "2026-11-28T18:00:00-03:00",
     "duracao": 82,
     "video": "/v/09-blockbuster-b.mp4",
-    "links": {}
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DgTSKifglBP/",
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7713331316346981650",
+      "facebook": "https://facebook.com/reel/1684059716637740"
+    }
   },
   {
     "slug": "08-americanas",
@@ -124,7 +129,11 @@
     "publicado": "2026-11-29T18:00:00-03:00",
     "duracao": 94,
     "video": "/v/08-americanas-b.mp4",
-    "links": {}
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DgV28pLKjuT/",
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7713702367744625927",
+      "facebook": "https://facebook.com/reel/1138334302396067"
+    }
   },
   {
     "slug": "11-tulipomania",
