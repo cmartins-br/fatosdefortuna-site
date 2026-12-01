@@ -143,7 +143,11 @@
     "publicado": "2026-11-30T18:00:00-03:00",
     "duracao": 82,
     "video": "/v/11-tulipomania-b.mp4",
-    "links": {}
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DgYbojKOH58/",
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7714073505112935701",
+      "facebook": "https://facebook.com/reel/1483849740566093"
+    }
   },
   {
     "slug": "10-havaianas",
