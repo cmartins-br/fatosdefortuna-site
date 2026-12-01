@@ -364,9 +364,14 @@
     "resumo": "Criado por um farmacêutico de São Luís nos anos 20, o guaraná cor-de-rosa resistiu à Coca-Cola no Maranhão. Em 2000 ainda tinha 1 em cada 5 refrigerantes vendidos no estado. Em 2001, a Coca comprou a marca e não mudou nada.",
     "tema": "Empresas",
     "tambem": ["Brasil"],
-    "publicado": "2026-12-01T20:00:00-03:00",
+    "publicado": "2026-12-01T12:00:00-03:00",
     "duracao": 102,
     "video": "/v/25-guarana-jesus.mp4",
-    "links": {}
+    "links": {
+      "youtube": "https://www.youtube.com/shorts/EzLL5jpPUSs",
+      "instagram": "https://www.instagram.com/reel/DgaSMIgB5XH/",
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7714355413990346036",
+      "facebook": "https://facebook.com/reel/4741218506202483"
+    }
   }
 ]
