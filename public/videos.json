@@ -357,5 +357,16 @@
       "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7713981334619753749",
       "facebook": "https://facebook.com/reel/1173036741845571"
     }
+  },
+  {
+    "slug": "25-guarana-jesus",
+    "titulo": "Guaraná Jesus: o refri rosa que a Coca-Cola comprou",
+    "resumo": "Criado por um farmacêutico de São Luís nos anos 20, o guaraná cor-de-rosa resistiu à Coca-Cola no Maranhão. Em 2000 ainda tinha 1 em cada 5 refrigerantes vendidos no estado. Em 2001, a Coca comprou a marca e não mudou nada.",
+    "tema": "Empresas",
+    "tambem": ["Brasil"],
+    "publicado": "2026-12-01T12:00:00-03:00",
+    "duracao": 102,
+    "video": "/v/25-guarana-jesus.mp4",
+    "links": {}
   }
 ]
