@@ -160,7 +160,12 @@
     "publicado": "2026-12-01T18:00:00-03:00",
     "duracao": 73,
     "video": "/v/10-havaianas.mp4",
-    "links": {}
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DgbAXE6BLJK/",
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7714444272216575284",
+      "facebook": "https://facebook.com/reel/1198789422476980",
+      "youtube": "https://www.youtube.com/shorts/TsmcJXRShYc"
+    }
   },
   {
     "slug": "doc-01-eike-batista",
