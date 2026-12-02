@@ -381,5 +381,16 @@
       "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7714355413990346036",
       "facebook": "https://facebook.com/reel/4741218506202483"
     }
+  },
+  {
+    "slug": "27-warren-buffett",
+    "titulo": "Warren Buffett: de US$ 7,60 a US$ 1 trilhão",
+    "resumo": "O Oráculo de Omaha morreu aos 96 anos. Comprou uma tecelagem em crise a US$ 7,60 por ação e fez dela uma empresa de US$ 1 trilhão. Na Coca-Cola, pagou US$ 1,3 bilhão e, só em 2022, recebeu US$ 704 milhões em dividendos.",
+    "tema": "Empresas",
+    "tambem": ["Mundo"],
+    "publicado": "2026-12-01T23:05:00-03:00",
+    "duracao": 75,
+    "video": "/v/27-warren-buffett.mp4",
+    "links": {}
   }
 ]
