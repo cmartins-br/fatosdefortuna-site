@@ -236,7 +236,12 @@
     "publicado": "2026-12-02T18:00:00-03:00",
     "duracao": 90,
     "video": "/v/12-decimo-terceiro.mp4",
-    "links": {}
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DgdlQedI1T5/",
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7714815678812884242",
+      "facebook": "https://facebook.com/reel/1679248780317901",
+      "youtube": "https://www.youtube.com/shorts/OzcHzSP_Ov8"
+    }
   },
   {
     "slug": "13-pizza-bitcoin",
