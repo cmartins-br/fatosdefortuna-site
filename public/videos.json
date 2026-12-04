@@ -423,5 +423,62 @@
       "facebook": "https://facebook.com/reel/1956867705722080",
       "youtube": "https://www.youtube.com/shorts/SL2ZqfbX7ug"
     }
+  },
+  {
+    "slug": "doc-02-varig",
+    "tipo": "documentario",
+    "titulo": "Varig: a maior aérea do Brasil faliu e ganhou R$ 4,7 bi",
+    "resumo": "A empresa dos próprios funcionários que dominou o céu brasileiro, quebrou e, já sem aviões, venceu a União no STF.",
+    "sinopse": [
+      "A Varig foi a maior companhia aérea do Brasil e faliu em 2010. Em março de 2024, já sem nenhum avião, a massa falida fechou um acordo para receber R$ 4,7 bilhões da União.",
+      "O documentário conta como uma empresa controlada pelos próprios funcionários cresceu comprando concorrentes e com o apoio do governo, chegou ao auge e quebrou com tarifas congeladas, dívidas em dólar e novos concorrentes. Depois vieram a venda da marca, o custo humano e a vitória no STF.",
+      "Valores em reais da época. A disputa do fundo Aerus segue na Justiça."
+    ],
+    "tema": "Empresas",
+    "publicado": "2026-12-04T12:00:00-03:00",
+    "duracao": 660,
+    "youtube": "EMmF2db8O0I",
+    "capa": "/capas/doc-02-varig.jpg",
+    "capitulos": [
+      {
+        "t": 0,
+        "titulo": "Falida e com R$ 4,7 bi a receber"
+      },
+      {
+        "t": 37,
+        "titulo": "O hidroavião"
+      },
+      {
+        "t": 105,
+        "titulo": "O primeiro funcionário"
+      },
+      {
+        "t": 179,
+        "titulo": "Crescer comprando, e com o governo"
+      },
+      {
+        "t": 273,
+        "titulo": "O auge"
+      },
+      {
+        "t": 324,
+        "titulo": "As quatro bombas"
+      },
+      {
+        "t": 424,
+        "titulo": "A queda"
+      },
+      {
+        "t": 535,
+        "titulo": "A virada, e o custo humano"
+      },
+      {
+        "t": 619,
+        "titulo": "O que derrubou a Varig"
+      }
+    ],
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=EMmF2db8O0I"
+    }
   }
 ]
