@@ -251,7 +251,12 @@
     "publicado": "2026-12-03T18:00:00-03:00",
     "duracao": 61,
     "video": "/v/13-pizza-bitcoin.mp4",
-    "links": {}
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DggKIgihgZd/",
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7715187186286497044",
+      "facebook": "https://facebook.com/reel/1008429341814492",
+      "youtube": "https://www.youtube.com/shorts/cTmYxU77LDo"
+    }
   },
   {
     "slug": "14-lego",
@@ -412,6 +417,11 @@
     "publicado": "2026-12-03T21:52:00-03:00",
     "duracao": 104,
     "video": "/v/28-ia-bitcoin.mp4",
-    "links": {}
+    "links": {
+      "instagram": "https://www.instagram.com/reel/Dggdp8It3dd/",
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7715246003758189842",
+      "facebook": "https://facebook.com/reel/1956867705722080",
+      "youtube": "https://www.youtube.com/shorts/SL2ZqfbX7ug"
+    }
   }
 ]
