@@ -402,5 +402,16 @@
       "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7714522982198103304",
       "facebook": "https://facebook.com/reel/1638769364688259"
     }
+  },
+  {
+    "slug": "28-ia-bitcoin",
+    "titulo": "A IA quebrou o bitcoin? O que a NSA disse",
+    "resumo": "O bitcoin caiu mais de 12% em 3/12/2026, de quase US$ 60 mil para perto de US$ 51 mil, depois que a NSA disse que empresas de IA relataram descobertas que afetam parte da criptografia usada hoje. Nenhum ataque foi divulgado, e Elon Musk respondeu: seguro, por enquanto.",
+    "tema": "Mundo",
+    "tambem": ["Empresas"],
+    "publicado": "2026-12-03T21:52:00-03:00",
+    "duracao": 104,
+    "video": "/v/28-ia-bitcoin.mp4",
+    "links": {}
   }
 ]
