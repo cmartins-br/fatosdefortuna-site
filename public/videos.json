@@ -428,6 +428,17 @@
     }
   },
   {
+    "slug": "29-jensen-huang",
+    "titulo": "Jensen Huang: escândalo derruba US$ 1,2 tri da Nvidia",
+    "resumo": "A Nvidia perdeu cerca de US$ 1,2 trilhão em valor de mercado em um mês de escândalo: suspeita de espionagem ligada à China, renúncia e volta de Jensen Huang, interrogatório no Congresso, sessão no Senado e um tombo de 7,8% em 4/12/2026. Huang não foi acusado de crime e nega irregularidades.",
+    "tema": "Empresas",
+    "tambem": ["Mundo"],
+    "publicado": "2026-12-05T14:00:00-03:00",
+    "duracao": 114,
+    "video": "/v/29-jensen-huang.mp4",
+    "links": {}
+  },
+  {
     "slug": "doc-02-varig",
     "tipo": "documentario",
     "titulo": "Varig: a maior aérea do Brasil faliu e ganhou R$ 4,7 bi",
