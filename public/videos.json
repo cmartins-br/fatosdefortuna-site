@@ -312,7 +312,12 @@
     "publicado": "2026-12-07T18:00:00-03:00",
     "duracao": 56,
     "video": "/v/17-3g-capital.mp4",
-    "links": {}
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DgqdJhUJxum/",
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7716670795266805013",
+      "facebook": "https://facebook.com/reel/1713253940157189",
+      "youtube": "https://www.youtube.com/shorts/dQsa6J6_3Zo"
+    }
   },
   {
     "slug": "18-kodak",
