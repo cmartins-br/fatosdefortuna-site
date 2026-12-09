@@ -328,7 +328,11 @@
     "publicado": "2026-12-08T18:00:00-03:00",
     "duracao": 66,
     "video": "/v/18-kodak-g.mp4",
-    "links": {}
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DgtB77NJg0u/",
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7717041822127656213",
+      "facebook": "https://facebook.com/reel/2574346343057628"
+    }
   },
   {
     "slug": "19-varig",
