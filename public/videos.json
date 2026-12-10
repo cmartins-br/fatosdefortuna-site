@@ -342,7 +342,12 @@
     "publicado": "2026-12-09T18:00:00-03:00",
     "duracao": 64,
     "video": "/v/19-varig.mp4",
-    "links": {}
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DgvmvhKoYxt/",
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7717412949723254023",
+      "facebook": "https://facebook.com/reel/1523260693110781",
+      "youtube": "https://www.youtube.com/shorts/F5tcE03HAgc"
+    }
   },
   {
     "slug": "20-encol",
