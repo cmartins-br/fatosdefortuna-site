@@ -357,7 +357,12 @@
     "publicado": "2026-12-10T18:00:00-03:00",
     "duracao": 67,
     "video": "/v/20-encol.mp4",
-    "links": {}
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DgyLrems_63/",
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7717784017470229812",
+      "facebook": "https://facebook.com/reel/1172291561942414",
+      "youtube": "https://www.youtube.com/shorts/bV0bbRLdDDs"
+    }
   },
   {
     "slug": "22-maksoud-plaza",
