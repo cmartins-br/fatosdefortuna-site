@@ -529,5 +529,16 @@
     "links": {
       "youtube": "https://www.youtube.com/watch?v=EMmF2db8O0I"
     }
+  },
+  {
+    "slug": "44-quantica-bitcoin",
+    "titulo": "Bitcoin em 21 segundos? A conta do Google",
+    "resumo": "Um estudo do Google de 8/12/2026, ainda sem revisão, calcula que até 13 computadores quânticos em rede tirariam a chave de um pagamento em bitcoin em cerca de 21 segundos. Mas essas máquinas ainda não existem: cada uma precisaria de até meio milhão de qubits.",
+    "tema": "Mundo",
+    "tambem": ["Empresas"],
+    "publicado": "2026-12-13T21:00:00-03:00",
+    "duracao": 109,
+    "video": "/v/44-quantica-bitcoin.mp4",
+    "links": {}
   }
 ]
