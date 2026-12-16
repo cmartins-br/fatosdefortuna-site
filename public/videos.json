@@ -555,5 +555,175 @@
     "duracao": 115,
     "video": "/v/45-eike-porsche.mp4",
     "links": {}
+  },
+  {
+    "slug": "47-heranca-buffett",
+    "titulo": "Herança de Warren Buffett: os filhos não herdam a fortuna",
+    "resumo": "Warren Buffett morreu com cerca de US$ 160 bilhões. Os filhos não ficam com o dinheiro: têm até 2034 para doar tudo. E a Fundação Gates ficou de fora.",
+    "tema": "Mundo",
+    "publicado": "2026-12-16T12:00:00-03:00",
+    "duracao": 102,
+    "video": "/v/47-heranca-buffett.mp4",
+    "links": {}
+  },
+  {
+    "slug": "46-eike-poco-ogx",
+    "titulo": "OGX do Eike: 5 mil barris que derrubaram tudo",
+    "resumo": "5 mil barris. Esse número fez a petroleira do Eike perder um quarto do valor em um dia, e foi o começo do fim.",
+    "tema": "Brasil",
+    "publicado": "2026-12-17T21:00:00-03:00",
+    "duracao": 101,
+    "video": "/v/46-eike-poco-ogx.mp4",
+    "links": {}
+  },
+  {
+    "slug": "34-esqueceram-de-mim",
+    "titulo": "Esqueceram de Mim: a Warner largou por US$ 1 mi",
+    "resumo": "A Warner tinha Esqueceram de Mim e largou o filme por uma diferença de cerca de US$ 1 milhão. A Fox pegou, e o filme fez US$ 476,7 milhões.",
+    "tema": "Mundo",
+    "publicado": "2026-12-18T21:00:00-03:00",
+    "duracao": 72,
+    "video": "/v/34-esqueceram-de-mim.mp4",
+    "links": {}
+  },
+  {
+    "slug": "33-silvio-santos-bau",
+    "titulo": "Silvio Santos: o carnê de Natal que virou império",
+    "resumo": "Um carnê de brinquedos de Natal virou o império de Silvio Santos. Mais de 50 anos depois, quase levou tudo junto.",
+    "tema": "Empresas",
+    "publicado": "2026-12-19T21:00:00-03:00",
+    "duracao": 95,
+    "video": "/v/33-silvio-santos-bau.mp4",
+    "links": {}
+  },
+  {
+    "slug": "38-coca-cola-papai-noel",
+    "titulo": "Papai Noel vermelho: a Coca-Cola não inventou",
+    "resumo": "Todo mundo jura que a Coca-Cola inventou o Papai Noel vermelho. Não inventou. A White Rock usou o Papai Noel 8 anos antes, e o vermelho já existia no século 19.",
+    "tema": "Empresas",
+    "publicado": "2026-12-20T21:00:00-03:00",
+    "duracao": 120,
+    "video": "/v/38-coca-cola-papai-noel.mp4",
+    "links": {}
+  },
+  {
+    "slug": "37-estrela",
+    "titulo": "Banco Imobiliário: a dona devia R$ 748 mi à União",
+    "resumo": "A dona do Banco Imobiliário reduziu uma dívida de R$ 748 mi com a União para R$ 72 mi. E mesmo assim pediu recuperação judicial.",
+    "tema": "Empresas",
+    "publicado": "2026-12-21T21:00:00-03:00",
+    "duracao": 96,
+    "video": "/v/37-estrela.mp4",
+    "links": {}
+  },
+  {
+    "slug": "40-chester",
+    "titulo": "Chester: por que ninguém nunca viu um vivo",
+    "resumo": "Você já comeu Chester no Natal. Mas já viu um vivo? Quase ninguém viu, e tem explicação.",
+    "tema": "Empresas",
+    "publicado": "2026-12-22T21:00:00-03:00",
+    "duracao": 116,
+    "video": "/v/40-chester.mp4",
+    "links": {}
+  },
+  {
+    "slug": "39-bauducco",
+    "titulo": "Bauducco: R$ 5,8 bi em panetone e um sócio à vista",
+    "resumo": "Um italiano veio ao Brasil cobrar uma dívida e acabou criando a Bauducco. Hoje Mondelēz e Nestlé estão de olho numa fatia da empresa.",
+    "tema": "Empresas",
+    "publicado": "2026-12-23T21:00:00-03:00",
+    "duracao": 101,
+    "video": "/v/39-bauducco.mp4",
+    "links": {}
+  },
+  {
+    "slug": "41-mariah-carey",
+    "titulo": "Mariah Carey: a música de Natal que rende milhões",
+    "resumo": "Uma música de Natal de 1994 ainda rende milhões por ano à Mariah Carey, e levou 25 anos para chegar ao topo.",
+    "tema": "Mundo",
+    "publicado": "2026-12-24T12:00:00-03:00",
+    "duracao": 123,
+    "video": "/v/41-mariah-carey.mp4",
+    "links": {}
+  },
+  {
+    "slug": "42-mappin",
+    "titulo": "Mappin: o prédio vendido quase pelo que custou",
+    "resumo": "O Mappin faliu em 1999, mas o prédio nunca foi dele. Comprado por R$ 70 mi em 2019 e vendido ao Sesc por cerca de R$ 71,5 mi em 2023.",
+    "tema": "Empresas",
+    "publicado": "2026-12-25T12:00:00-03:00",
+    "duracao": 130,
+    "video": "/v/42-mappin.mp4",
+    "links": {}
+  },
+  {
+    "slug": "31-lady-gaga-copacabana",
+    "titulo": "Lady Gaga de graça em Copacabana: quem pagou?",
+    "resumo": "O show da Lady Gaga em Copacabana foi de graça. Mas quase R$ 30 milhões saíram de dinheiro público. Quem pagou, e por quê?",
+    "tema": "Brasil",
+    "publicado": "2026-12-26T21:00:00-03:00",
+    "duracao": 81,
+    "video": "/v/31-lady-gaga-copacabana.mp4",
+    "links": {}
+  },
+  {
+    "slug": "30-sinatra-rock-in-rio",
+    "titulo": "Sinatra no Maracanã: o recorde antes do Rock in Rio",
+    "resumo": "175 mil pessoas pagaram para ver Sinatra no Maracanã em 1980. E foi esse show que deu origem ao Rock in Rio, que no começo deu prejuízo de US$ 8 milhões.",
+    "tema": "Brasil",
+    "publicado": "2026-12-27T21:00:00-03:00",
+    "duracao": 77,
+    "video": "/v/30-sinatra-rock-in-rio.mp4",
+    "links": {}
+  },
+  {
+    "slug": "43-reveillon-copacabana",
+    "titulo": "Réveillon de Copacabana: grátis e de R$ 4 bi",
+    "resumo": "A maior festa de Ano Novo do Brasil é de graça. Mas quem paga a conta? E quanto ela movimenta?",
+    "tema": "Brasil",
+    "publicado": "2026-12-30T21:00:00-03:00",
+    "duracao": 117,
+    "video": "/v/43-reveillon-copacabana.mp4",
+    "links": {}
+  },
+  {
+    "slug": "26-playcenter",
+    "titulo": "Playcenter: o maior rival nasceu dentro do parque",
+    "resumo": "O maior rival do Playcenter nasceu dentro do próprio Playcenter. O Hopi Hari começou como \"Playcenter Great Adventure\", mas o grupo perdeu o controle do projeto, e depois o próprio parque.",
+    "tema": "Empresas",
+    "publicado": "2027-01-01T21:00:00-03:00",
+    "duracao": 86,
+    "video": "/v/26-playcenter.mp4",
+    "links": {}
+  },
+  {
+    "slug": "32-hotel-gloria",
+    "titulo": "Eike comprou o Hotel Glória e ninguém mais dormiu",
+    "resumo": "Eike Batista comprou o Hotel Glória para fazer um 6 estrelas. O hotel nunca mais recebeu um hóspede.",
+    "tema": "Brasil",
+    "publicado": "2027-01-03T21:00:00-03:00",
+    "duracao": 83,
+    "video": "/v/32-hotel-gloria.mp4",
+    "links": {}
+  },
+  {
+    "slug": "35-ronaldo-cruzeiro",
+    "titulo": "Ronaldo e o Cruzeiro: só R$ 50 mi saíram do bolso",
+    "resumo": "A manchete dizia R$ 400 milhões. Mas Ronaldo só precisou tirar R$ 50 milhões do bolso para comprar o Cruzeiro.",
+    "tema": "Brasil",
+    "publicado": "2027-01-04T21:00:00-03:00",
+    "duracao": 104,
+    "video": "/v/35-ronaldo-cruzeiro.mp4",
+    "links": {}
+  },
+  {
+    "slug": "36-rolim-tam",
+    "titulo": "Comandante Rolim: o tapete vermelho que fez a TAM",
+    "resumo": "O Comandante Rolim fez a TAM decolar com tapete vermelho no embarque. Mas o controle não ficou com a família dele.",
+    "tema": "Empresas",
+    "publicado": "2027-01-05T21:00:00-03:00",
+    "duracao": 101,
+    "video": "/v/36-rolim-tam.mp4",
+    "links": {}
   }
 ]
