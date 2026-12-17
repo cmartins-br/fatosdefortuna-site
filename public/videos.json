@@ -554,7 +554,12 @@
     "publicado": "2026-12-16T21:00:00-03:00",
     "duracao": 115,
     "video": "/v/45-eike-porsche.mp4",
-    "links": {}
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DhB2eBXhMAZ/",
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7720057841352019221",
+      "facebook": "https://facebook.com/reel/29445964855045750",
+      "youtube": "https://www.youtube.com/shorts/LNAT_mX9zZw"
+    }
   },
   {
     "slug": "47-heranca-buffett",
