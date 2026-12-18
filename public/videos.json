@@ -584,7 +584,12 @@
     "publicado": "2026-12-17T21:00:00-03:00",
     "duracao": 101,
     "video": "/v/46-eike-poco-ogx.mp4",
-    "links": {}
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DhEbL5mQnKH/",
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7720428565216398599",
+      "facebook": "https://facebook.com/reel/1534122175242528",
+      "youtube": "https://www.youtube.com/shorts/42CqYQ9fmpI"
+    }
   },
   {
     "slug": "34-esqueceram-de-mim",
