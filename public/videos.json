@@ -745,5 +745,48 @@
     "duracao": 101,
     "video": "/v/36-rolim-tam.mp4",
     "links": {}
+  },
+  {
+    "slug": "63-hp-franquia",
+    "titulo": "Harry Potter: de 500 livros a uma fortuna bilionária",
+    "resumo": "Harry Potter começou com 500 exemplares de capa dura e um adiantamento de £ 2.500. Hoje são mais de 600 milhões de livros e US$ 7,7 bilhões de bilheteria.",
+    "tema": "Mundo",
+    "tambem": ["Empresas"],
+    "publicado": "2026-12-21T18:00:00-03:00",
+    "duracao": 92,
+    "video": "/v/63-hp-franquia.mp4",
+    "links": {}
+  },
+  {
+    "slug": "60-hp-custo",
+    "titulo": "Série Harry Potter: quase US$ 200 mi na metade",
+    "resumo": "A série Harry Potter da HBO pode já ter gastado quase US$ 200 milhões com as filmagens pela metade, segundo estimativa do The Times e do Deadline.",
+    "tema": "Empresas",
+    "tambem": ["Mundo"],
+    "publicado": "2026-12-22T18:00:00-03:00",
+    "duracao": 99,
+    "video": "/v/60-hp-custo.mp4",
+    "links": {}
+  },
+  {
+    "slug": "61-hp-elenco",
+    "titulo": "Harry Potter HBO: 32 mil crianças para 3 vagas",
+    "resumo": "Cerca de 32 mil crianças se inscreveram na seleção aberta da série Harry Potter da HBO, e o novo Ron nunca tinha feito filme nem série.",
+    "tema": "Mundo",
+    "publicado": "2026-12-24T18:00:00-03:00",
+    "duracao": 85,
+    "video": "/v/61-hp-elenco.mp4",
+    "links": {}
+  },
+  {
+    "slug": "62-hp-dono",
+    "titulo": "Harry Potter: quem manda na franquia agora?",
+    "resumo": "A série Harry Potter estreia numa empresa com dono novo: a Skydance concluiu a compra da Warner Bros. Discovery por cerca de US$ 110 bilhões.",
+    "tema": "Empresas",
+    "tambem": ["Mundo"],
+    "publicado": "2026-12-25T18:00:00-03:00",
+    "duracao": 81,
+    "video": "/v/62-hp-dono.mp4",
+    "links": {}
   }
 ]
