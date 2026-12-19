@@ -599,7 +599,12 @@
     "publicado": "2026-12-18T21:00:00-03:00",
     "duracao": 72,
     "video": "/v/34-esqueceram-de-mim.mp4",
-    "links": {}
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DhHACkGB49G/",
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7720799821929516340",
+      "facebook": "https://facebook.com/reel/2136131093695772",
+      "youtube": "https://www.youtube.com/shorts/e6iOhnqe9h8"
+    }
   },
   {
     "slug": "33-silvio-santos-bau",
