@@ -614,7 +614,12 @@
     "publicado": "2026-12-19T21:00:00-03:00",
     "duracao": 95,
     "video": "/v/33-silvio-santos-bau.mp4",
-    "links": {}
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DhJkyVgq0nd/",
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7721170841349672199",
+      "facebook": "https://facebook.com/reel/1175850541762079",
+      "youtube": "https://www.youtube.com/shorts/sCNLk5BFk2A"
+    }
   },
   {
     "slug": "38-coca-cola-papai-noel",
