@@ -474,6 +474,59 @@
     }
   },
   {
+    "slug": "doc-03-silvio-santos",
+    "tipo": "documentario",
+    "titulo": "Silvio Santos devia R$ 4 bi e pagou com R$ 450 mi",
+    "resumo": "Do camelô da Lapa ao Baú, ao SBT e ao banco que quase levou tudo: como o grupo saiu de uma dívida de R$ 3,8 bilhões.",
+    "sinopse": [
+      "Em 2011, o Grupo Silvio Santos devia cerca de R$ 3,8 bilhões ao Fundo Garantidor de Créditos por causa do rombo do Banco PanAmericano. Saiu da dívida entregando um título de R$ 450 milhões do BTG Pactual.",
+      "O documentário conta como um camelô do Rio montou o Baú da Felicidade, comprou horário na TV até ter a própria rede, criou a Tele Sena e um banco, e como esse banco quase levou o SBT embora. No fim, o que sobrou para a família.",
+      "Valores em reais da época, sem correção. Silvio Santos não foi acusado no caso PanAmericano; situação dos processos informada até dez/2026."
+    ],
+    "tema": "Empresas",
+    "publicado": "2026-12-19T23:05:00-03:00",
+    "duracao": 681,
+    "youtube": "A-od_9Q5DPU",
+    "capa": "/capas/doc-03-silvio-santos.jpg",
+    "capitulos": [
+      {
+        "t": 0,
+        "titulo": "O papel de R$ 450 milhões"
+      },
+      {
+        "t": 55,
+        "titulo": "O camelô que recusou o rádio"
+      },
+      {
+        "t": 117,
+        "titulo": "O Baú que não podia falhar"
+      },
+      {
+        "t": 180,
+        "titulo": "Comprando a própria televisão"
+      },
+      {
+        "t": 272,
+        "titulo": "A máquina de dinheiro do domingo"
+      },
+      {
+        "t": 362,
+        "titulo": "O rombo"
+      },
+      {
+        "t": 538,
+        "titulo": "O que sobrou"
+      },
+      {
+        "t": 648,
+        "titulo": "Encerramento"
+      }
+    ],
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=A-od_9Q5DPU"
+    }
+  },
+  {
     "slug": "doc-02-varig",
     "tipo": "documentario",
     "titulo": "Varig: a maior aérea do Brasil faliu e ganhou R$ 4,7 bi",
