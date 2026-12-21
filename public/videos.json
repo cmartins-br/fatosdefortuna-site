@@ -682,7 +682,12 @@
     "publicado": "2026-12-20T21:00:00-03:00",
     "duracao": 120,
     "video": "/v/38-coca-cola-papai-noel.mp4",
-    "links": {}
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DhMJuDYO2jV/",
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7721541953220889908",
+      "facebook": "https://facebook.com/reel/4327363487560893",
+      "youtube": "https://www.youtube.com/shorts/FEk6lJ_JaN4"
+    }
   },
   {
     "slug": "37-estrela",
