@@ -697,7 +697,12 @@
     "publicado": "2026-12-21T21:00:00-03:00",
     "duracao": 96,
     "video": "/v/37-estrela.mp4",
-    "links": {}
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DhOumuRtS49/",
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7721913310693690631",
+      "facebook": "https://facebook.com/reel/1037497749428816",
+      "youtube": "https://www.youtube.com/shorts/3ysWJUlj4CQ"
+    }
   },
   {
     "slug": "40-chester",
@@ -818,7 +823,12 @@
     "publicado": "2026-12-21T18:00:00-03:00",
     "duracao": 92,
     "video": "/v/63-hp-franquia.mp4",
-    "links": {}
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DhOZtyNwC4h/",
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7721866483239816455",
+      "facebook": "https://facebook.com/reel/1005809522255370",
+      "youtube": "https://www.youtube.com/shorts/hANNPqOtfjo"
+    }
   },
   {
     "slug": "60-hp-custo",
