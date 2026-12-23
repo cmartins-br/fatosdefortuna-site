@@ -714,7 +714,12 @@
     "publicado": "2026-12-22T21:00:00-03:00",
     "duracao": 116,
     "video": "/v/40-chester.mp4",
-    "links": {}
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DhRTcGNqJRU/",
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7722284506715147541",
+      "facebook": "https://facebook.com/reel/1162051506581109",
+      "youtube": "https://www.youtube.com/shorts/9V9WCeg7SF4"
+    }
   },
   {
     "slug": "39-bauducco",
@@ -841,7 +846,12 @@
     "publicado": "2026-12-22T18:00:00-03:00",
     "duracao": 99,
     "video": "/v/60-hp-custo.mp4",
-    "links": {}
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DhQ-fzyvUGw/",
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7722237528283155732",
+      "facebook": "https://facebook.com/reel/2538274053652692",
+      "youtube": "https://www.youtube.com/shorts/qMzSREPKTtQ"
+    }
   },
   {
     "slug": "61-hp-elenco",
