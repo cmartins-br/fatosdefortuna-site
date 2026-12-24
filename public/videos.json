@@ -732,7 +732,8 @@
     "links": {
       "instagram": "https://www.instagram.com/reel/DhT4IlMg7Et/",
       "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7722655520217140500",
-      "facebook": "https://facebook.com/reel/1213472084555086"
+      "facebook": "https://facebook.com/reel/1213472084555086",
+      "youtube": "https://www.youtube.com/shorts/TkYxc1rEUh8"
     }
   },
   {
@@ -743,7 +744,12 @@
     "publicado": "2026-12-24T12:00:00-03:00",
     "duracao": 123,
     "video": "/v/41-mariah-carey.mp4",
-    "links": {}
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DhVf6u4NTAm/",
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7722889155096743189",
+      "facebook": "https://facebook.com/reel/4470102639970662",
+      "youtube": "https://www.youtube.com/shorts/Jev-wcCKZ6U"
+    }
   },
   {
     "slug": "42-mappin",
