@@ -729,7 +729,11 @@
     "publicado": "2026-12-23T21:00:00-03:00",
     "duracao": 70,
     "video": "/v/39-bauducco-v2.mp4",
-    "links": {}
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DhT4IlMg7Et/",
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7722655520217140500",
+      "facebook": "https://facebook.com/reel/1213472084555086"
+    }
   },
   {
     "slug": "41-mariah-carey",
