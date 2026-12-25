@@ -770,7 +770,7 @@
     "titulo": "Lady Gaga de graça em Copacabana: quem pagou?",
     "resumo": "O show da Lady Gaga em Copacabana foi de graça. Mas quase R$ 30 milhões saíram de dinheiro público. Quem pagou, e por quê?",
     "tema": "Brasil",
-    "publicado": "2026-12-26T21:00:00-03:00",
+    "publicado": "2027-01-11T21:00:00-03:00",
     "duracao": 81,
     "video": "/v/31-lady-gaga-copacabana.mp4",
     "links": {}
@@ -891,6 +891,92 @@
     "publicado": "2026-12-25T18:00:00-03:00",
     "duracao": 81,
     "video": "/v/62-hp-dono.mp4",
+    "links": {}
+  },
+  {
+    "slug": "21-mega-da-virada",
+    "titulo": "Mega da Virada: e se você comprasse todos os jogos?",
+    "resumo": "Comprar todos os 50 milhões de jogos da Mega da Virada custa R$ 300 milhões. Na virada de 2025, quem fizesse isso teria perdido mais de R$ 100 milhões.",
+    "tema": "Brasil",
+    "publicado": "2026-12-28T21:00:00-03:00",
+    "duracao": 80,
+    "video": "/v/21-mega-da-virada.mp4",
+    "links": {}
+  },
+  {
+    "slug": "48-kibon",
+    "titulo": "Kibon: o sorvete brasileiro criado por americanos",
+    "resumo": "O Chicabon foi criado por dois americanos que tinham trabalhado em Xangai. Em 1997 a Kibon foi vendida por US$ 930 milhões. Hoje ela está numa empresa de quase € 8 bilhões.",
+    "tema": "Empresas",
+    "tambem": [
+      "Mundo"
+    ],
+    "publicado": "2026-12-29T21:00:00-03:00",
+    "duracao": 77,
+    "video": "/v/48-kibon.mp4",
+    "links": {}
+  },
+  {
+    "slug": "49-quitandinha",
+    "titulo": "Palácio Quitandinha: o hotel-cassino que durou 2 anos",
+    "resumo": "O Palácio Quitandinha foi feito para ser o maior hotel-cassino da América do Sul. Como cassino, durou pouco mais de 2 anos.",
+    "tema": "Brasil",
+    "publicado": "2026-12-31T12:00:00-03:00",
+    "duracao": 78,
+    "video": "/v/49-quitandinha.mp4",
+    "links": {}
+  },
+  {
+    "slug": "50-corte-de-zeros",
+    "titulo": "Corte de zeros: 1 real = 2,75 quintilhões de réis",
+    "resumo": "R$ 1 equivale a 2,75 quintilhões de réis. O Brasil cortou 12 zeros da moeda em 26 anos.",
+    "tema": "Brasil",
+    "publicado": "2027-01-02T21:00:00-03:00",
+    "duracao": 84,
+    "video": "/v/50-corte-de-zeros.mp4",
+    "links": {}
+  },
+  {
+    "slug": "51-queen-morumbi",
+    "titulo": "Queen no Morumbi: o show que o Maracanã recusou",
+    "resumo": "Em 1981 o Queen foi barrado no Maracanã. Foi para o Morumbi e levou 131 mil pagantes numa noite.",
+    "tema": "Brasil",
+    "publicado": "2027-01-06T21:00:00-03:00",
+    "duracao": 69,
+    "video": "/v/51-queen-morumbi.mp4",
+    "links": {}
+  },
+  {
+    "slug": "52-ubs-bilionarios",
+    "titulo": "Bilionários no Brasil: 15 novos em 1 ano, diz UBS",
+    "resumo": "O Brasil ganhou 15 novos bilionários em um ano, segundo o UBS.",
+    "tema": "Brasil",
+    "tambem": [
+      "Mundo"
+    ],
+    "publicado": "2027-01-07T21:00:00-03:00",
+    "duracao": 61,
+    "video": "/v/52-ubs-bilionarios.mp4",
+    "links": {}
+  },
+  {
+    "slug": "53-mccartney-maracana",
+    "titulo": "Paul McCartney no Maracanã: 184 mil um mês após o Collor",
+    "resumo": "Um mês depois do Plano Collor bloquear a poupança, 184 mil pessoas pagaram para ver Paul McCartney no Maracanã.",
+    "tema": "Brasil",
+    "publicado": "2027-01-08T21:00:00-03:00",
+    "duracao": 64,
+    "video": "/v/53-mccartney-maracana.mp4",
+    "links": {}
+  },
+  {
+    "slug": "58-academias-janeiro",
+    "titulo": "Academia em janeiro: o \"Natal\" da Smart Fit",
+    "resumo": "Para as academias, o Natal é em janeiro. Em janeiro de 2024, a Smart Fit somou 322 mil alunos num único mês. Se você se matriculou agora, parabéns: você é o presente.",
+    "tema": "Empresas",
+    "publicado": "2027-01-13T21:00:00-03:00",
+    "duracao": 60,
+    "video": "/v/58-academias-janeiro.mp4",
     "links": {}
   }
 ]
