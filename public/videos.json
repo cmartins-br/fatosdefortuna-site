@@ -978,5 +978,58 @@
     "duracao": 60,
     "video": "/v/58-academias-janeiro.mp4",
     "links": {}
+  },
+  {
+    "slug": "54-copacabana-palace",
+    "titulo": "Copacabana Palace: o hotel que ficou pronto atrasado",
+    "resumo": "O hotel mais famoso do Brasil foi construído para uma festa e ficou pronto quase um ano depois que ela começou. Hoje ele pertence ao dono da Louis Vuitton.",
+    "tema": "Empresas",
+    "publicado": "2027-01-09T21:00:00-03:00",
+    "duracao": 92,
+    "video": "/v/54-copacabana-palace.mp4",
+    "links": {}
+  },
+  {
+    "slug": "55-beto-carrero",
+    "titulo": "Beto Carrero World: o caubói que fez o maior parque",
+    "resumo": "O parque temático mais visitado da América Latina foi criado por um artista de circo que se vestia de caubói. Em 2025 foram 2,9 milhões de visitantes.",
+    "tema": "Empresas",
+    "publicado": "2027-01-10T21:00:00-03:00",
+    "duracao": 68,
+    "video": "/v/55-beto-carrero.mp4",
+    "links": {}
+  },
+  {
+    "slug": "56-casas-bahia",
+    "titulo": "Casas Bahia: da charrete do mascate aos R$ 17 bi",
+    "resumo": "A Casas Bahia começou com um mascate e uma charrete. Em 2026, pediu recuperação judicial com R$ 17,3 bilhões em dívidas.",
+    "tema": "Empresas",
+    "publicado": "2026-12-26T21:00:00-03:00",
+    "duracao": 116,
+    "video": "/v/56-casas-bahia.mp4",
+    "links": {}
+  },
+  {
+    "slug": "57-cacau-show",
+    "titulo": "Cacau Show: começou com 2 mil ovos aos 17 anos",
+    "resumo": "Aos 17 anos, ele aceitou uma encomenda de 2.000 ovos de Páscoa que não sabia como fazer. Em 2025, segundo a empresa, a Cacau Show faturou R$ 9 bilhões.",
+    "tema": "Empresas",
+    "publicado": "2027-01-12T21:00:00-03:00",
+    "duracao": 56,
+    "video": "/v/57-cacau-show.mp4",
+    "links": {}
+  },
+  {
+    "slug": "59-tupperware",
+    "titulo": "Tupperware: quebrou nos EUA, sobrevive na América Latina",
+    "resumo": "A Tupperware quebrou nos Estados Unidos. Quem segura a marca hoje é a América Latina: Brasil e México eram 80% do faturamento em 2025.",
+    "tema": "Empresas",
+    "tambem": [
+      "Mundo"
+    ],
+    "publicado": "2027-01-14T21:00:00-03:00",
+    "duracao": 85,
+    "video": "/v/59-tupperware.mp4",
+    "links": {}
   }
 ]

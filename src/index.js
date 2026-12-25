@@ -1,6 +1,6 @@
 // Serve os vídeos guardados no R2 (/v/<arquivo>.mp4) e importa vídeos do Metricool.
 // Todo o resto é servido pelos arquivos estáticos de /public.
-const METRICOOL = /^https:\/\/static\.metricool\.com\/planner\/\d{6}\/8366136-file-\d+\.(mp4|jpe?g)$/;
+const METRICOOL = /^https:\/\/static\.metricool\.com\/(?:planner|video-converter)\/\d{6}\/8366136-file-\d+\.(mp4|jpe?g)$/;
 const KEY = /^[a-z0-9-]+\.(mp4|jpg)$/;
 
 export default {
