@@ -759,7 +759,11 @@
     "publicado": "2026-12-25T12:00:00-03:00",
     "duracao": 123,
     "video": "/v/42-mappin-v2.mp4",
-    "links": {}
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DhYD-YTha4z/",
+      "facebook": "https://facebook.com/reel/28876007128739584",
+      "youtube": "https://www.youtube.com/shorts/aEdfIpeVqbI"
+    }
   },
   {
     "slug": "31-lady-gaga-copacabana",
