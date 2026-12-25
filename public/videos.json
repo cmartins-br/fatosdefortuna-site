@@ -871,7 +871,12 @@
     "publicado": "2026-12-24T18:00:00-03:00",
     "duracao": 85,
     "video": "/v/61-hp-elenco.mp4",
-    "links": {}
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DhWIIESBjKo/",
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7722979801824234760",
+      "facebook": "https://facebook.com/reel/2425507481586081",
+      "youtube": "https://www.youtube.com/shorts/i8mQhk1sfss"
+    }
   },
   {
     "slug": "62-hp-dono",
