@@ -1013,7 +1013,12 @@
     "publicado": "2026-12-26T21:00:00-03:00",
     "duracao": 116,
     "video": "/v/56-casas-bahia.mp4",
-    "links": {}
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DhbmRugtdof/",
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7723768356746153217",
+      "facebook": "https://facebook.com/reel/2521422835274406",
+      "youtube": "https://www.youtube.com/shorts/-sOd332hTVw"
+    }
   },
   {
     "slug": "57-cacau-show",
