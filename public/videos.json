@@ -784,7 +784,12 @@
     "publicado": "2026-12-27T21:00:00-03:00",
     "duracao": 77,
     "video": "/v/30-sinatra-rock-in-rio.mp4",
-    "links": {}
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DheLBQ-hthG/",
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7724139253692763393",
+      "facebook": "https://facebook.com/reel/1238113558593022",
+      "youtube": "https://www.youtube.com/shorts/MPEJinOz-kI"
+    }
   },
   {
     "slug": "43-reveillon-copacabana",
