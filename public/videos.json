@@ -915,6 +915,17 @@
     "links": {}
   },
   {
+    "slug": "65-chuck-norris",
+    "titulo": "Chuck Norris e o livro que ele tentou barrar",
+    "resumo": "As piadas sobre Chuck Norris viraram livro em 2007, e o ator processou o autor e a editora. Tudo terminou num acordo sigiloso, e em 2009 ele lançou o livro oficial.",
+    "tema": "Mundo",
+    "tambem": ["Empresas"],
+    "publicado": "2026-12-30T12:00:00-03:00",
+    "duracao": 101,
+    "video": "/v/65-chuck-norris.mp4",
+    "links": {}
+  },
+  {
     "slug": "64-marvel-vingadores",
     "titulo": "Vingadores: os heróis que a Sony recusou por US$ 25 mi",
     "resumo": "Em 1998, a Marvel ofereceu quase todos os seus heróis à Sony por US$ 25 milhões, segundo o livro The Big Picture. Em 2026, Vingadores: Doutor Destino fez US$ 977 milhões na estreia.",
