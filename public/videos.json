@@ -922,7 +922,11 @@
     "publicado": "2026-12-28T21:00:00-03:00",
     "duracao": 80,
     "video": "/v/21-mega-da-virada.mp4",
-    "links": {}
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DhgvxQChN-a/",
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7724510144373034260",
+      "facebook": "https://facebook.com/reel/1069944886139678"
+    }
   },
   {
     "slug": "65-chuck-norris",
