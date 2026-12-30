@@ -938,7 +938,11 @@
     "publicado": "2026-12-30T12:00:00-03:00",
     "duracao": 101,
     "video": "/v/65-chuck-norris.mp4",
-    "links": {}
+    "links": {
+      "instagram": "https://www.instagram.com/reel/Dhk79kWBKXY/",
+      "facebook": "https://facebook.com/reel/1219091031066721",
+      "youtube": "https://www.youtube.com/shorts/FkwWJwWtIuY"
+    }
   },
   {
     "slug": "64-marvel-vingadores",
@@ -970,7 +974,8 @@
     "links": {
       "instagram": "https://www.instagram.com/reel/DhjUrBQsTHY/",
       "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7724881530430033172",
-      "facebook": "https://facebook.com/reel/1656136459152567"
+      "facebook": "https://facebook.com/reel/1656136459152567",
+      "youtube": "https://www.youtube.com/shorts/tO176OcJWkE"
     }
   },
   {
