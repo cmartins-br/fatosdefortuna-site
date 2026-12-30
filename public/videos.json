@@ -967,7 +967,11 @@
     "publicado": "2026-12-29T21:00:00-03:00",
     "duracao": 77,
     "video": "/v/48-kibon.mp4",
-    "links": {}
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DhjUrBQsTHY/",
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7724881530430033172",
+      "facebook": "https://facebook.com/reel/1656136459152567"
+    }
   },
   {
     "slug": "49-quitandinha",
