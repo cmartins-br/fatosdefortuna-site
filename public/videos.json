@@ -1007,6 +1007,7 @@
     "video": "/v/65-chuck-norris.mp4",
     "links": {
       "instagram": "https://www.instagram.com/reel/Dhk79kWBKXY/",
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7725114262191934721",
       "facebook": "https://facebook.com/reel/1219091031066721",
       "youtube": "https://www.youtube.com/shorts/FkwWJwWtIuY"
     }
@@ -1053,7 +1054,12 @@
     "publicado": "2026-12-31T12:00:00-03:00",
     "duracao": 78,
     "video": "/v/49-quitandinha.mp4",
-    "links": {}
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DhnglJuB5lO/",
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7725484903801965830",
+      "facebook": "https://facebook.com/reel/1275555225142837",
+      "youtube": "https://www.youtube.com/shorts/lt6_dTvHmSg"
+    }
   },
   {
     "slug": "50-corte-de-zeros",
