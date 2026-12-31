@@ -1,5 +1,54 @@
 [
   {
+    "slug": "doc-04-mappin-mesbla",
+    "tipo": "documentario",
+    "titulo": "Mappin e Mesbla: quem ficou com os prédios das gigantes",
+    "resumo": "As duas redes faliram em 1999, mas os prédios continuaram valendo milhões. Três endereços, quem comprou e por quanto.",
+    "sinopse": [
+      "Mappin e Mesbla faliram em 1999, mas os prédios das duas gigantes continuaram valendo milhões.",
+      "O documentário vai da Praça Ramos, em São Paulo, à torre do relógio na Rua do Passeio, no Rio: três endereços, quem comprou, por quanto, e por que o prédio do Mappin nunca foi do Mappin.",
+      "Valores em reais da época, sem correção. As informações sobre a obra da torre do Rio são de reportagens de outubro de 2026."
+    ],
+    "tema": "Empresas",
+    "publicado": "2027-01-23T12:00:00-03:00",
+    "duracao": 482,
+    "youtube": "kUDKXJODpC4",
+    "capa": "/capas/doc-04-mappin-mesbla.jpg",
+    "capitulos": [
+      {
+        "t": 0,
+        "titulo": "O prédio que nunca foi do Mappin"
+      },
+      {
+        "t": 41,
+        "titulo": "A loja no prédio dos outros"
+      },
+      {
+        "t": 96,
+        "titulo": "A torre do relógio"
+      },
+      {
+        "t": 152,
+        "titulo": "O comprador das duas"
+      },
+      {
+        "t": 228,
+        "titulo": "Julho de 1999"
+      },
+      {
+        "t": 272,
+        "titulo": "Quem ficou com os prédios"
+      },
+      {
+        "t": 426,
+        "titulo": "O que sobrou"
+      }
+    ],
+    "links": {
+      "youtube": "https://www.youtube.com/watch?v=kUDKXJODpC4"
+    }
+  },
+  {
     "slug": "66-um-real-1994",
     "titulo": "R$ 1 em 1994 comprava 11 pães. E hoje?",
     "resumo": "Em julho de 1994, R$ 1 comprava 11 pãezinhos em São Paulo. Hoje, na média, não compra nem um. O nome disso é inflação: os preços foram multiplicados por cerca de 9.",
