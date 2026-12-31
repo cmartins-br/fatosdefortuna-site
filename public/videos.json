@@ -809,7 +809,12 @@
     "publicado": "2026-12-30T21:00:00-03:00",
     "duracao": 117,
     "video": "/v/43-reveillon-copacabana.mp4",
-    "links": {}
+    "links": {
+      "instagram": "https://www.instagram.com/reel/Dhl5lLGzuja/",
+      "tiktok": "https://www.tiktok.com/@fatosdefortuna/video/7725252916054985990",
+      "facebook": "https://facebook.com/reel/1171971865473826",
+      "youtube": "https://www.youtube.com/shorts/XEdYhRiwxlc"
+    }
   },
   {
     "slug": "26-playcenter",
