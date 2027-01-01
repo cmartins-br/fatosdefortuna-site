@@ -49,6 +49,32 @@
     }
   },
   {
+    "slug": "71-fazendas-mais-caras",
+    "titulo": "As 3 fazendas mais caras anunciadas no Brasil",
+    "resumo": "Uma fazenda com escola, lojas, agência bancária e pista para jatinho, anunciada por R$ 5,8 bilhões. As três mais caras ficam em Mato Grosso, num levantamento de julho de 2025.",
+    "tema": "Brasil",
+    "tambem": [
+      "Empresas"
+    ],
+    "publicado": "2027-01-20T21:00:00-03:00",
+    "duracao": 77,
+    "video": "/v/71-fazendas-mais-caras.mp4",
+    "links": {}
+  },
+  {
+    "slug": "70-itapemirim-ita",
+    "titulo": "Itapemirim: a aérea que parou de voar em um dia",
+    "resumo": "Em 6 de dezembro de 2021, um diretor disse na Câmara que a nova aérea era motivo de orgulho. Onze dias depois, todos os voos foram cancelados.",
+    "tema": "Brasil",
+    "tambem": [
+      "Empresas"
+    ],
+    "publicado": "2027-01-19T21:00:00-03:00",
+    "duracao": 89,
+    "video": "/v/70-itapemirim-ita.mp4",
+    "links": {}
+  },
+  {
     "slug": "69-kolynos-sorriso",
     "titulo": "Kolynos: a líder do Brasil que perdeu o próprio nome",
     "resumo": "A Kolynos era a pasta de dente mais vendida do Brasil. A Colgate comprou a marca, o Cade impôs condições e o nome sumiu por 4 anos. No lugar dela, nasceu a Sorriso.",
