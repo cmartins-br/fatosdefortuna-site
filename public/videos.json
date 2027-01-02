@@ -1016,7 +1016,11 @@
     "publicado": "2027-01-01T21:00:00-03:00",
     "duracao": 86,
     "video": "/v/26-playcenter.mp4",
-    "links": {}
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DhrDJd2oEf2/",
+      "facebook": "https://facebook.com/reel/1540518401554771",
+      "youtube": "https://www.youtube.com/shorts/td4tMSj43CY"
+    }
   },
   {
     "slug": "32-hotel-gloria",
